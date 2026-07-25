@@ -149,37 +149,6 @@
             font-weight: 800;
         }
 
-        .video-section {
-            text-align: center;
-        }
-
-        .video-play-btn {
-            display: inline-block;
-            width: 200px;
-            height: 200px;
-            background: #FF69B4;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            margin: 30px 0;
-            box-shadow: 0 10px 40px rgba(255, 105, 180, 0.3);
-        }
-
-        .video-play-btn:hover {
-            background: #FF1493;
-            transform: scale(1.1);
-        }
-
-        .video-play-btn::before {
-            content: '▶';
-            color: white;
-            font-size: 80px;
-            margin-left: 20px;
-        }
-
         .video-container {
             max-width: 800px;
             margin: 30px auto;
@@ -417,6 +386,9 @@
             .instructor-layout {
                 grid-template-columns: 1fr;
             }
+            .video-container iframe {
+                height: 300px;
+            }
         }
     </style>
 </head>
@@ -452,15 +424,9 @@
         </div>
     </section>
 
-    <section id="video" class="video-section">
+    <section id="video">
         <div class="container">
             <h2>📹 Mira cómo transformarás tus habilidades</h2>
-            
-            <!-- Botón para abrir en YouTube -->
-            <a href="https://www.youtube.com/watch?v=8WlXj5ACuEA" target="_blank" class="video-play-btn" title="Ver video en YouTube"></a>
-            <p style="color: #666; margin: 20px 0; font-size: 14px;">Haz click en el botón de play para ver el video en YouTube</p>
-            
-            <!-- Embed alternativo -->
             <div class="video-container">
                 <iframe src="https://www.youtube.com/embed/8WlXj5ACuEA?autoplay=0&controls=1&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
